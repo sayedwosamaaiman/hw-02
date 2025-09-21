@@ -1,0 +1,72 @@
+ body{
+            background-color: rgb(18, 11, 163)
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+        h1{
+            color: rgb(170, 21, 21);
+            text-shadow: 2px 2px 5px yellow;
+        }
+        h2{
+            color: rgb(0, 0, 255);
+            text-shadow: 2px 2px 5px green;
+        }
+        h3{
+            color: rgb(255, 140, 0);
+            text-shadow: 2px 2px 5px purple;
+        }
+        h4{
+            color: rgb(75, 0, 130);
+            text-shadow: 2px 2px 5px orange;
+        }
+        h5{
+            color: rgb(255, 20, 147);
+            text-shadow: 2px 2px 5px blue;
+        }
+        h6{
+            color: rgb(34, 139, 34);
+            text-shadow: 2px 2px 5px red;
+        }
+        p{
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        mark{
+            background-color: yellow;
+            color: black;
+        }
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+        img{
+            width:300px ;
+            height: auto;
+            margin:10px ;
+            border-radius:10px ;
+        }
+        video{
+            width:500px ;
+            height:auto ;
+            margin:10px ;
+            border-radius:10px ;
+        }
+        iframe{
+            margin:10px ;
+            border-radius:10px ;
+        }
+        table{
+            width:80% ;
+            margin:auto ;
+            border-collapse: collapse;
+        }
+        th,td{
+            border:1px solid black ;
+            padding:10px ;
+        }
+        th{
+            background-color: lightgray ;
+        }
